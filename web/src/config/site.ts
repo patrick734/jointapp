@@ -15,7 +15,7 @@ export const SITE = {
     jointly: "0x89D9d5288fD0e095cc9785a5B93DA0FCA05725B7" as `0x${string}` | "",
     feeVault: "0x96D4d8677d190c8E476c84E3953F3eCAb88F327C" as `0x${string}` | "",
     /** The $JOINT token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x2ae63ea5d3c540726bbd5732ca0571a2ec8e4049" as `0x${string}` | "",
   },
   /** Block Jointly was deployed at. */
   deployBlock: 20077249,
