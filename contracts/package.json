@@ -1,0 +1,7 @@
+{
+  "name": "jointly-contracts",
+  "private": true,
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0"
+  }
+}
