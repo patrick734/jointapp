@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    jointly: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    jointly: "0x89D9d5288fD0e095cc9785a5B93DA0FCA05725B7" as `0x${string}` | "",
+    feeVault: "0x96D4d8677d190c8E476c84E3953F3eCAb88F327C" as `0x${string}` | "",
     /** The $JOINT token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Jointly was deployed at. */
-  deployBlock: 0,
+  deployBlock: 20077249,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

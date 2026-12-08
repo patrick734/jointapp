@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 20077249,
+  "owner": "0xbb961f159275c269fd950D0d87a5509aEfbe0EBb",
+  "treasury": "0xbb961f159275c269fd950D0d87a5509aEfbe0EBb",
+  "JointlyFeeVault": "0x96D4d8677d190c8E476c84E3953F3eCAb88F327C",
+  "Jointly": "0x89D9d5288fD0e095cc9785a5B93DA0FCA05725B7",
+  "JointWallet": "0x7DAF2E23eD41efCdF678469477e8e3F5354A0870",
+  "feeBps": 50,
+  "token": ""
+}
